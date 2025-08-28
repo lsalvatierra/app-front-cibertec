@@ -1,0 +1,21 @@
+<div class="module-header">
+    <div class="left">
+        <h3>{{titleForm}}</h3>
+    </div>
+    <div class="right">
+        <button matButton="filled" (click)="saveCategory()" >Guardar</button>
+    </div>
+    <hr />
+</div>
+<div class="form-container">
+    <form class="form" [formGroup]="categoryForm">
+        <mat-form-field class="example-full-width">
+            <mat-label>Nombre de categoria</mat-label>
+            <input type="text" matInput name="nombre" formControlName="nombre">
+        </mat-form-field>
+        <mat-form-field class="example-full-width">
+            <mat-label>Descripción de categoria</mat-label>
+            <input type="text" matInput name="descripcion" formControlName="descripcion">
+        </mat-form-field>         
+    </form>
+</div>
